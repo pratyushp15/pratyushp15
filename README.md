@@ -36,7 +36,18 @@
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-**Also work with:** Microservices, REST & SOAP APIs, Spring Data JPA, CI/CD pipelines, JIRA
+**Generative AI**  
+![Generative AI](https://img.shields.io/badge/Generative%20AI-412991?style=flat&logo=openai&logoColor=white)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-5A4FCF?style=flat&logo=&logoColor=white)
+![LLM APIs](https://img.shields.io/badge/LLM%20API%20Integration-1A7F64?style=flat&logo=&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat&logo=&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=flat&logo=&logoColor=white)
+
+**AI-Assisted Development**  
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat&logo=githubcopilot&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
+
+**Also work with:** Microservices, REST & SOAP APIs, Spring Data JPA, CI/CD pipelines, JIRA, multi-agent workflows, AI-assisted code review
 
 ---
 
