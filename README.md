@@ -6,7 +6,7 @@
 - 💻 Freelancing since **April 2025** — backend services, API design, CI/CD with Docker and Azure
 - 🤖 Currently studying **Generative AI & Multi-Agent Systems** (IBM, via Coding Ninjas) — LLM APIs, agentic workflows, prompt engineering
 - 🌱 Learning **Kafka**, **Redis** and **Kubernetes**
-- 📬 Open to mid-level **Java Backend / Full Stack** roles
+- 📬 Open to mid-level **Java Backend / Full Stack** and **AI / GenAI Engineer** roles
 
 ---
 
@@ -42,6 +42,9 @@
 ![LLM APIs](https://img.shields.io/badge/LLM%20API%20Integration-1A7F64?style=flat&logo=&logoColor=white)
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat&logo=&logoColor=white)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=flat&logo=&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat&logo=&logoColor=white)
+![Vector DBs](https://img.shields.io/badge/Vector%20Databases-4B5563?style=flat&logo=&logoColor=white)
 
 **AI-Assisted Development**  
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat&logo=githubcopilot&logoColor=white)
