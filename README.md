@@ -1,10 +1,75 @@
-- 👋 Hi, I’m @pratyushp15
-- 👀 I’m interested in Data science
-- 🌱 I’m currently learning ML with Py
-- 💞️ I’m looking to collaborate on ------
-- 📫 How to reach me mail me pb9532883@gmail.com
+# Hi, I'm Pratyush 👋
 
-<!---
-pratyushp15/pratyushp15 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Java Backend Developer** based in Bengaluru, India — building REST APIs and microservices with Java 17 and Spring Boot.
+
+- 🏢 ~2.2 years as a Software Engineer at **Cognizant** (client: Humana), working on Java/Spring Boot services, JUnit coverage, SonarQube and SAST remediation
+- 💻 Freelancing since **April 2025** — backend services, API design, CI/CD with Docker and Azure
+- 🤖 Currently studying **Generative AI & Multi-Agent Systems** (IBM, via Coding Ninjas) — LLM APIs, agentic workflows, prompt engineering
+- 🌱 Learning **Kafka**, **Redis** and **Kubernetes**
+- 📬 Open to mid-level **Java Backend / Full Stack** roles
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages & Core**  
+![Java](https://img.shields.io/badge/Java%2017-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
+**Frameworks**  
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot%203.x-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat&logo=hibernate&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
+
+**Databases**  
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+
+**Testing & Quality**  
+![JUnit5](https://img.shields.io/badge/JUnit%205-25A162?style=flat&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat&logo=&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat&logo=sonarqube&logoColor=white)
+
+**DevOps & Cloud**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+**Also work with:** Microservices, REST & SOAP APIs, Spring Data JPA, CI/CD pipelines, JIRA
+
+---
+
+## 📌 What I'm Building
+
+| Project | What it is |
+|---|---|
+| **AI Interviewer Agent** | An agentic AI project that conducts and evaluates mock interviews |
+| **ScamGuard AI** | GenAI project for detecting scam and fraudulent messages |
+| **Inventory Management System** | Full-stack inventory app — Spring Boot, Thymeleaf/JSP, MySQL |
+
+---
+
+## 🎓 Education & Certifications
+
+- **B.Tech, Computer Science** — Siksha 'O' Anusandhan (SOA) University
+- **Microsoft Certified: Azure Fundamentals (AZ-900)**
+- **Generative AI Essentials for Software Developers** — IBM SkillsBuild
+- **Advanced Certification on Generative AI & Multi-Agent Systems** — IBM (in progress)
+
+---
+
+## 📫 Reach Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/pratyush-patel-pp1504)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:pratyushp.work15@gmail.com)
+
+📧 pratyushp.work15@gmail.com
+
+---
+
+<div align="center">
+
+![Pratyush's GitHub stats](https://github-readme-stats.vercel.app/api?username=pratyushp15&show_icons=true&hide_border=true&theme=default)
+
+</div>
